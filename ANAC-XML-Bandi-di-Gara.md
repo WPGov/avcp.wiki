@@ -1,5 +1,3 @@
-# ANAC XML Bandi di Gara
-
 Questa pagina raccoglie le istruzioni di installazione, utilizzo e risoluzione dei problemi più frequenti del plugin **ANAC XML Bandi di Gara**.
 
 ---
